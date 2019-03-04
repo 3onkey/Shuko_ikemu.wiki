@@ -2,7 +2,7 @@ March 4, 2019
 
 What is your idea? 
 
-Title: Map of BioArt
+Title: Map of BioArt<br>
 Description: Information Visualisation of BioArt history, artworks, artists and science.
 
 
