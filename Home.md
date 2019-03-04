@@ -1,3 +1,4 @@
+
 Hi, my name is Shuko Ikemura. <br/>
 I am a Graphic Designer based in Tokyo. <br/>
 I have taken some workshops by BCL since a couple of years ago, these were “common flower” and “make DNA and input to a piece of rice by Joe Davis” and more. <br/>
