@@ -7,7 +7,9 @@ Description: Information Visualisation of BioArt history, artworks, artists and 
 
 
 Information Graphics of The History of Bio-Artists
-The purpose is to highlight the contributions of bio-artists to illustrate the personal aspect behind the development of the combination of biology and art. I plan to realize this by creating a timeline infographic stylizing the many artist who have contributed to the development of the field over time.
+The purpose is to highlight the contributions of bio-artists to illustrate the personal aspect behind the development of the combination of biology and art. I plan to realize this by creating a timeline infographic stylizing the many artist who have contributed to the development of the field over time
+
+コンセプトを入れる
 
 An example timeline (I will find other, better examples later -- or make a small illustrative sample):<br/>
 http://www.francescofranchi.com/projects/infographics<br/>
