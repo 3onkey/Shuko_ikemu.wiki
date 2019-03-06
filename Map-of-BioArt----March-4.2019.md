@@ -6,7 +6,7 @@ March 4, 2019
 Title: Map of BioArt <br/>
 Description: Information Visualisation of BioArt history, artworks, artists and science.
 
-### # ## [Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
+### [Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
 
 
 Information Graphics of The History of Bio-Artists
