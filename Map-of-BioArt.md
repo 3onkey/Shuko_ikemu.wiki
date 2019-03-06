@@ -7,7 +7,10 @@ Title: Map of BioArt <br/>
 Description: Information Visualisation of BioArt history, artworks, artists and science.
 
 Information Graphics of The History of Bio-Artists
-The purpose is to highlight the contributions of bio-artists to illustrate the personal aspect behind the development of the combination of biology and art. I plan to realize this by creating a timeline infographic stylizing the many artist who have contributed to the development of the field over time
+The purpose is to highlight the contributions of bio-artists to illustrate the personal aspect behind the development of the combination of biology and art. I plan to realize this by creating a timeline infographic stylizing the many artist who have contributed to the development of the field over time. 
+
+Bio-art approaches to connect with society and predict our future life on the planet.
+By doing this research and following these art activities, I believe I can get closer to the meaning  our existence. 
 
 ### [Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
 
