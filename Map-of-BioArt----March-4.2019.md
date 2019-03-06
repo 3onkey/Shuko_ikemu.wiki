@@ -36,6 +36,8 @@ I have taken some workshops by BCL since a couple of years ago, these were “co
 I have also joined a few company projects on genetics as a graphic designer.
 I took up BIO HACK ACADEMY because I wanted to make something through these experience!
 
+https://ilab-inc.jp/en/
+http://wanic.asia/en/
 
 
 #BHA Forum
