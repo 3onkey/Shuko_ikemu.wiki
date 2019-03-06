@@ -32,5 +32,11 @@ Unlike a research project there won’t be a “research notebook,” however, i
 These can serve as the documentation of the thought process and allow people to interpret the creative process.
 
 
+## About me
+Hi, my name is Shuko Ikemura. 
+I am a Graphic Designer based in Tokyo. 
+I have taken some workshops by BCL since a couple of years ago, these were “common flower” and “BioArt workshop by Joe Davis” and more. 
+I have also joined a few company projects on genetics as a graphic designer.
+I took up BIO HACK ACADEMY because I wanted to make something through these experience!
 
 #BHA Forum
