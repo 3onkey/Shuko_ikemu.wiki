@@ -27,10 +27,8 @@ I'm planning :
 ・arrange the timeline <br/>
 ・Output image: PDF(paper) or Website Interface. <br/>
 
-
-
 <br/>
-<br/>
+
 ## About me
 Hi, my name is Shuko Ikemura. 
 I am a Graphic Designer based in Tokyo. 
