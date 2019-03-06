@@ -29,7 +29,7 @@ I'm planning :
 
 [Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
 
-## About me``
+## About me
 Hi, my name is Shuko Ikemura. 
 I am a Graphic Designer based in Tokyo. 
 I have taken some workshops by BCL since a couple of years ago, these were “common flower” and “BioArt workshop by Joe Davis” and more. 
