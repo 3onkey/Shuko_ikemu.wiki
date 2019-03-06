@@ -32,3 +32,6 @@ https://www.youtube.com/watch?time_continue=22&v=RcYy8jc71TY　<br/>
 Unlike a research project there won’t be a “research notebook,” however, in order to create the best graphics, I will do a lot of research, make many notes, and create many drafts.<br/>
 These can serve as the documentation of the thought process and allow people to interpret the creative process.
 
+
+
+#BHA Forum
