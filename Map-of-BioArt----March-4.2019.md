@@ -6,6 +6,8 @@ March 4, 2019
 Title: Map of BioArt <br/>
 Description: Information Visualisation of BioArt history, artworks, artists and science.
 
+### # ## [Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
+
 
 Information Graphics of The History of Bio-Artists
 The purpose is to highlight the contributions of bio-artists to illustrate the personal aspect behind the development of the combination of biology and art. I plan to realize this by creating a timeline infographic stylizing the many artist who have contributed to the development of the field over time
@@ -27,7 +29,6 @@ I'm planning :
 ・arrange the timeline <br/>
 ・Output image: PDF(paper) or Website Interface. <br/>
 
-[Presentation file / March4](https://drive.google.com/file/d/1URBHvllVK0g2A-KriTZi3HYXfk1Ymgmi/view?usp=sharing)
 
 ## About me
 Hi, my name is Shuko Ikemura. 
