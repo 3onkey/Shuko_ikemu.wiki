@@ -24,7 +24,7 @@ Reference (for myself):<br/>
 https://www.youtube.com/watch?time_continue=22&v=RcYy8jc71TY　<br/>
 
 
-I'm planning :
+I'm planning : <br/>
 ・Choose several outstanding works in bio-art through development of field. Part of this will to be choose a suitable representative “beginning” of bio-art, and highlight artists who’ve made interesting or powerful contributions until now.<br/>
 ・Research artist and material / technical skill<br/>
 ・arrange the timeline <br/>
