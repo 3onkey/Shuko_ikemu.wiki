@@ -29,7 +29,8 @@ I'm planning :
 
 
 
-
+<br/>
+<br/>
 ## About me
 Hi, my name is Shuko Ikemura. 
 I am a Graphic Designer based in Tokyo. 
